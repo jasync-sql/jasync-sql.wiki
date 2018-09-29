@@ -2,7 +2,7 @@ A connection pool is used for two reasons:
 * Reusing connections - Since the overhead of initiating a connection to the database is high (handshake etc'), connection pools allow keeping connections alive thus reducing that overhead.
 * Limiting resources - Creating a DB connection per user request can be overwhelming to the DB. The pool used as a barrier, limiting the number of max connections.
 
-There are many implementations for connection pool for JDBC. However, we can not use those in an async driver since we except not to block a thread when a connection is not available, but get a `Future` that will be ready when the connection is ready.
+There are many implementations of connection pool for JDBC. However, we can not use those in an async driver since we except not to block a thread when a connection is not available, but get a `Future` that will be ready when the connection is ready.
 
 `ConnectionPool` is implementing the `Connection` interface, so it is very easy to use it just as a regular connection without complexity. Behind the scene `ConnectionPool` uses `ObjectPool` to keep connections. 
 There are 2 types of pools:

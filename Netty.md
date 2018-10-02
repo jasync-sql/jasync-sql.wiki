@@ -1,2 +1,4 @@
 jasync-sql is using [netty](https://netty.io/) for its async communication with the database.  
-This page will describe the extensions over netty.
+This page will describe the extensions over netty and how the framework is used. Relevant examples here will be about MySQL but is the same for other drivers.    
+
+The entry point for bootstrapping is `ConnectionHandler` which extends `SimpleChannelInboundHandler`. On the `connect()` [method](https://github.com/jasync-sql/jasync-sql/blob/c5279b5774cf52177c81ae7400465b1b7dce6649/mysql-async/src/main/java/com/github/jasync/sql/db/mysql/codec/MySQLConnectionHandler.kt#L78) it inits the `Channel` add all encoders/decoders and itself to handlers list.

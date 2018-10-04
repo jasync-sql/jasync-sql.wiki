@@ -12,6 +12,7 @@ Content:
 * [Overview](Home) (This page).
 * [Getting started](Getting-Started)
 * Internals
+  * [API Overview](API-Overview)
   * [Connection Pool](Connection-Pool)
   * [Netty](Netty) 
 

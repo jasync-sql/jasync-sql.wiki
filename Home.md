@@ -11,6 +11,7 @@ Content:
 
 * [Overview](Home) (This page).
 * [Getting started](Getting-Started)
+* [FAQ](FAQ)
 * Internals
   * [API Overview](API-Overview)
   * [Connection Pool](Connection-Pool)

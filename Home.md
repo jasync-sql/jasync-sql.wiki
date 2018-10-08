@@ -11,9 +11,10 @@ Content:
 
 * [Overview](Home) (This page).
 * [Getting started](Getting-Started)
+* [API Overview](API-Overview)
+* [Kotlin Specific API](Kotlin-API)
 * [FAQ](FAQ)
 * Internals
-  * [API Overview](API-Overview)
   * [Connection Pool](Connection-Pool)
   * [Netty](Netty)
   * [Query Timeout](Query-Timeout) 

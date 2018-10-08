@@ -15,7 +15,8 @@ Content:
 * Internals
   * [API Overview](API-Overview)
   * [Connection Pool](Connection-Pool)
-  * [Netty](Netty) 
+  * [Netty](Netty)
+  * [Query Timeout](Query-Timeout) 
 
 
 Usually, querying a database include 3 layers: Driver API, Connection Pool, and ORM or another way to get type safety. At the moment, this library implements both a driver and a connection pool. It is possible to use the driver separately.

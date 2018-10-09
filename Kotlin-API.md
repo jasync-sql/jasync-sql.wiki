@@ -5,6 +5,6 @@ This page describes API's that are intended to use from Kotlin code.
 * RowData - operator `get` and `invoke`, generic casting.
 * `Configuration` and `PoolConfiguration` are data classes, so `copy` can be easily used.  
 
-Kotlin coroutines are not supported out of the box yet but can be used via extensions. [Here is an example] (https://medium.com/@OhadShai/async-with-style-kotlin-web-backend-with-ktor-coroutines-and-jasync-mysql-b34e8c83e4bd).
+Kotlin coroutines are not supported out of the box yet but can be used via extensions. [Here is an example](https://medium.com/@OhadShai/async-with-style-kotlin-web-backend-with-ktor-coroutines-and-jasync-mysql-b34e8c83e4bd).
 
 Once `kotlinx.coroutines` will get to GA, we will add support for it. 

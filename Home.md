@@ -11,6 +11,7 @@ Content:
 
 * [Overview](Home) (This page).
 * [Getting started](Getting-Started)
+* [Managing Connections](Managing-Connections)
 * [API Overview](API-Overview)
 * [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)

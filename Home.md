@@ -12,6 +12,7 @@ Content:
 * [Overview](Home) (This page).
 * [Getting started](Getting-Started)
 * [API Overview](API-Overview)
+* [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)
 * [FAQ](FAQ)
 * Internals

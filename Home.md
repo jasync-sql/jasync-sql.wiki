@@ -5,6 +5,7 @@ This is not supposed to be a JDBC replacement, these drivers aim to cover the co
 
 Supported databases:
 * [MySQL](https://www.mysql.com/)
+* [MariaDB](https://mariadb.org/) - Not tested but should be compatible with MySQL.
 * [PostgreSQL](https://www.postgresql.org/)
 
 Content:

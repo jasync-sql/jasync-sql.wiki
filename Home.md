@@ -4,8 +4,8 @@ jasync-sql is simple, async, Netty-based, performant and reliable database drive
 This is not supposed to be a JDBC replacement, these drivers aim to cover the common process of _send a statement, get a response_ that you usually see in applications out there.
 
 Supported databases:
-* MySQL
-* PostgreSQL
+* [MySQL](https://www.mysql.com/)
+* [PostgreSQL](https://www.postgresql.org/)
 
 Content:
 
@@ -20,5 +20,10 @@ Content:
   * [Query Timeout](Query-Timeout) 
 
 
-Usually, querying a database include 3 layers: Driver API, Connection Pool, and ORM or another way to get type safety. At the moment, this library implements both a driver and a connection pool. It is possible to use the driver separately.
+Usually, querying a database include 3 layers: Driver API, Connection Pool, and ORM or another way to get type safety. This library has all those:
+* A driver.
+* A connection pool. 
+* a-la-JDBC type safety.
+
+It is possible to use the driver separately.
 

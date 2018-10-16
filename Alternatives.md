@@ -2,3 +2,5 @@
 * [Mauricion deprecated](https://github.com/mauricio/postgresql-async)
 * [vertex reactive-pg](https://github.com/reactiverse/reactive-pg-client)
 * [spring postgres r2dbc](https://github.com/r2dbc/r2dbc-client)
+* [postgres-async-driver](https://github.com/alaisi/postgres-async-driver)
+* [finagle mysql](https://twitter.github.io/finagle/docs/com/twitter/finagle/Mysql$)

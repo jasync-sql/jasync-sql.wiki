@@ -18,6 +18,7 @@ Content:
 * [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)
 * [FAQ](FAQ)
+* [Links](Links)
 * Internals
   * [Connection Pool](Connection-Pool)
   * [Netty](Netty)

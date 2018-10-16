@@ -1,7 +1,7 @@
 ## Mentions
 
 * [awesome-java](https://github.com/akullpp/awesome-java#database)
-* [awesome-kotlin](https://kotlin.link/?q=jasync-sql) and [also](https://github.com/KotlinBy/awesome-kotlin#libraries-frameworks-database)
+* [awesome-kotlin](https://kotlin.link/?q=jasync-sql) and also [here](https://github.com/KotlinBy/awesome-kotlin#libraries-frameworks-database)
 
 ## Alternatives
 

@@ -5,10 +5,10 @@
 
 ## Alternatives
 
-A nonexhaustive list of alternatives, most of them are for PostgreSQL only.
+A nonexhaustive list of alternatives, most of those are for PostgreSQL only.
 
 * [JDBC](https://www.oracle.com/technetwork/java/javase/jdbc/index.html) - blocking
-* [Mauricion](https://github.com/mauricio/postgresql-async) - deprecated
+* [Mauricio](https://github.com/mauricio/postgresql-async) - deprecated
 * [vertex reactive-pg](https://github.com/reactiverse/reactive-pg-client) - uses vertex
 * [spring postgres r2dbc](https://github.com/r2dbc/r2dbc-client)
 * [postgres-async-driver](https://github.com/alaisi/postgres-async-driver)

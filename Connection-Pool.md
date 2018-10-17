@@ -14,6 +14,6 @@ Main classes in the API:
 * `ConnectionPool` implementation which works with `SingleThreadedAsyncObjectPool`.
 * `PartitionedConnectionPool` implementation.
 * `PoolConfiguration` - hold the configuration.
-* `ObjectFactory` - interface responsible to create/validate/destroy actual connections. There are 2 implementations: `MySQLConnectionFactory` and `PostgreSQLConnectionFactory.
+* `ObjectFactory` - interface responsible to create/validate/destroy actual connections. There are 2 implementations: `MySQLConnectionFactory` and `PostgreSQLConnectionFactory`.
 
 In the works is a new implementation that is based on an Actor from kotlinx.coroutines without blocking ops.

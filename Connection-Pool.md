@@ -4,7 +4,7 @@ A connection pool is used for two reasons:
 
 There are many implementations of connection pool for JDBC. However, we can not use those in an async driver since we except not to block a thread when a connection is not available, but get a `Future` that will be completed when the connection is ready.
 
-`ConnectionPool` is implementing the `Connection` interface, so it is very easy to use it just as a regular connection without complexity. Behind the scene `ConnectionPool` uses `ObjectPool` to keep connections. 
+`ConnectionPool` is implementing the `Connection` interface for covenience, allows using it just as one would use a regular connection. Behind the scene `ConnectionPool` uses `ObjectPool` to keep connections. 
 There are 2 types of pools:
 * `SingleThreaded` - it occupies a dedicated thread for connection management in order to avoid concurrency issues. See more explanation how that works [here](https://github.com/Kotlin/kotlinx.coroutines/blob/master/docs/shared-mutable-state-and-concurrency.md#thread-confinement-fine-grained). This method is problematic because operations are done one after another.
 * `PartitionedPool` - a workaround to the blocking issue with `SingleThreaded` that create multiple `SingleThreaded ConnectionPools` each with its own worker. The pool is selected by a modulus on `thread id`.

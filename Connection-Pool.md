@@ -6,12 +6,14 @@ There are many implementations of connection pool for JDBC. However, we can not 
 
 `ConnectionPool` is implementing the `Connection` interface for covenience, allows using it just as one would use a regular connection. Behind the scene `ConnectionPool` uses `ObjectPool` to keep connections. 
 There are 2 types of pools:
-* `SingleThreaded` - it occupies a dedicated thread for connection management in order to avoid concurrency issues. See more explanation how that works [here](https://github.com/Kotlin/kotlinx.coroutines/blob/master/docs/shared-mutable-state-and-concurrency.md#thread-confinement-fine-grained). This method is problematic because operations are done one after another.
-* `PartitionedPool` - a workaround to the blocking issue with `SingleThreaded` that create multiple `SingleThreaded ConnectionPools` each with its own worker. The pool is selected by a modulus on `thread id`.
+* `SingleThreaded` - it occupies a dedicated thread for connection management in order to avoid concurrency issues. See more explanation how that works [here](https://github.com/Kotlin/kotlinx.coroutines/blob/master/docs/shared-mutable-state-and-concurrency.md#thread-confinement-fine-grained). This method is problematic because operations are done one after another. On top of that, there are couple of operations that are blocking: creating a connection and testing idle connections. There are various issues for high latency when working in some scenarios.
+* `PartitionedPool` - a workaround to the blocking issue with `SingleThreadedConnectionPool` that create multiple `SingleThreaded ConnectionPools` each with its own worker. The pool is selected by a modulus on `thread id`.
 
 Main classes in the API:
 * `AsyncObjectPool` interface.
 * `ConnectionPool` implementation which works with `SingleThreadedAsyncObjectPool`.
 * `PartitionedConnectionPool` implementation.
 * `PoolConfiguration` - hold the configuration.
-* `ObjectFactory` - interface responsible to create/validate/destroy actual connections. There are 2 implementations: `MySQLConnectionFactory` and `PostgreSQLConnectionFactory`.
+* `ObjectFactory` - interface responsible to create/validate/destroy actual connections. There are 2 implementations: `MySQLConnectionFactory` and `PostgreSQLConnectionFactory.
+
+In the works is a new implementation that is based on an Actor from kotlinx.coroutines without blocking ops.

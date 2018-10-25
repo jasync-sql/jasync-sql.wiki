@@ -1,6 +1,7 @@
 ### Q: I inserted a row, how do I get an auto-incremented id?
 
-A: In MySQL `MySQLQueryResult` has a field `lastInsertId`. In PosgreSQL use [`Insert` with `Returning`](https://stackoverflow.com/questions/2944297/postgresql-function-for-last-inserted-id).
+A: In MySQL `MySQLQueryResult` has a field `lastInsertId`. There are other solutions as well as described here: http://www.mysqltutorial.org/mysql-last_insert_id.aspx.  
+In PosgreSQL use [Insert with Returning](https://stackoverflow.com/questions/2944297/postgresql-function-for-last-inserted-id).
 
 ### Q: Are transactions supported?
 

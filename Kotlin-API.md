@@ -9,4 +9,4 @@ Kotlin coroutines are not supported out of the box yet but can be used via exten
 
 Once `kotlinx.coroutines` will get to GA, we will add support for it. 
 
-An example Kotlin project can be found here: https://github.com/oshai/jasync-meets-ktor
+An example Kotlin project can be found here: https://github.com/jasync-sql/jasync-sql/tree/master/samples/ktor

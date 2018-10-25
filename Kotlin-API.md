@@ -1,4 +1,4 @@
-Although `jasync-sql` is mostly written in Kotlin, most of the API's are written so it will be easily used from Java.  
+Although `jasync-sql` is mostly written in Kotlin, most of the API's are written so it will be easily used from Java as well as Kotlin.  
 This page describes API's that are intended to use from Kotlin code.
 
 * ResultSet - operator `invoke`.

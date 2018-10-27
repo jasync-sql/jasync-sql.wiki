@@ -2,6 +2,7 @@
 
 * [awesome-java](https://github.com/akullpp/awesome-java#database)
 * [awesome-kotlin](https://kotlin.link/?q=jasync-sql) and also [here](https://github.com/KotlinBy/awesome-kotlin#libraries-frameworks-database)
+* [swift.ctolib.com](https://swift.ctolib.com/jasync-sql-jasync-sql.html)
 
 ## Alternatives
 

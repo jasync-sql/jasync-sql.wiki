@@ -10,7 +10,7 @@ Supported databases:
 
 Content:
 
-* [Overview](Home) (This page).
+* [Overview](Home) (This page)
 * [Getting started](Getting-Started)
 * [Managing Connections](Managing-Connections)
 * [Examples](https://github.com/jasync-sql/jasync-sql/tree/master/samples)

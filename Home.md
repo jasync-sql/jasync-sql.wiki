@@ -13,6 +13,7 @@ Content:
 * [Overview](Home) (This page)
 * [Getting started](Getting-Started)
 * [Managing Connections](Managing-Connections)
+* [Executing Statements](Executing-Statements)
 * [Examples](https://github.com/jasync-sql/jasync-sql/tree/master/samples)
 * [API Overview](API-Overview)
 * [Type Safety](Type-Safety)

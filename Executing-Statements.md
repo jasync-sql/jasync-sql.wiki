@@ -1,3 +1,9 @@
+# Overview
+This page describes executing statements and getting the result with the driver.
+
+The examples in this page are in Kotlin and use coroutines with `SuspendingConnection`. To obtain a `SuspendingConnection` call `connection.asSuspending` property.
+The examples are similar to Java. In Java you will work with `Connection` directly and all results are using callbacks with `CompletableFuture`. Other than that the lib interface is the same.
+
 ## Query
 
 Let's see how to execute a query on a table with the following create definition:

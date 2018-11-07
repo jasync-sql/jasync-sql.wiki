@@ -1,4 +1,4 @@
-# Overview
+## Overview
 This page describes executing statements and getting the result with the driver.
 
 The examples in this page are in Kotlin and use coroutines with `SuspendingConnection`. To obtain a `SuspendingConnection` call `connection.asSuspending` property.
@@ -32,3 +32,16 @@ result[0]["name"] // 'Boogie Man'
 // also possible to get type safe result
 result[0].getInt("id") // 1 
 ```
+
+To see the exact data types head on to the section on the wiki:
+[MySQL](https://github.com/jasync-sql/jasync-sql/wiki/MySQL-Types)
+[PostgreSQL](https://github.com/jasync-sql/jasync-sql/wiki/PostgreSQL-Types)
+
+### Error handling
+
+When an error occurred, a `com.github.jasync.sql.db.exceptions.DatabaseException` will be thrown. 
+Completable Future will be completed exceptionally.
+
+## Prepared Statements
+
+ 

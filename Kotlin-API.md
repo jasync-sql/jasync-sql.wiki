@@ -24,7 +24,7 @@ val suspendingConnection: SuspendingConnection = connection.asSuspending
 
 Behind the scenes, `SuspendingConnection` is a wrapper that delegates all calls to the underlying `Connection` and converts the future to suspend method using coroutines extension from the kotlinx.coroutines.
 
-More details [here](https://medium.com/@OhadShai/just-a-small-example-of-how-kotlin-coroutines-are-great-c9774fe8434).
+More details [here](https://medium.com/@OhadShai/just-a-small-example-of-how-kotlin-coroutines-are-great-c9774fe8434). More examples can be found on [Executing Statements](Executing-Statements).
 
 In case you want to know there was also [previous api](https://medium.com/@OhadShai/async-with-style-kotlin-web-backend-with-ktor-coroutines-and-jasync-mysql-b34e8c83e4bd).
 

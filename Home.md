@@ -23,7 +23,10 @@ Content:
 * Internals
   * [Connection Pool](Connection-Pool)
   * [Netty](Netty)
-  * [Query Timeout](Query-Timeout) 
+  * [Query Timeout](Query-Timeout)
+  * Supported Data Types
+    * [MySQL Types](MySQL-Types)
+    * [PostgreSQL Types](PostgreSQL-Types) 
 
 
 Usually, querying a database include 3 layers: Driver API, Connection Pool, and ORM or another way to get type safety. This library has all those:

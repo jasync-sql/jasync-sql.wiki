@@ -40,7 +40,7 @@ To see the exact data types head on to the section on the wiki:
 ### Error handling
 
 When an error occurred, a `com.github.jasync.sql.db.exceptions.DatabaseException` will be thrown. 
-Completable Future will be completed exceptionally.
+`CompletableFuture` callback will be completed exceptionally.
 
 ## Prepared Statements
 

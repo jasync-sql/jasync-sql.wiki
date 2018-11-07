@@ -28,4 +28,4 @@ More details [here](https://medium.com/@OhadShai/just-a-small-example-of-how-kot
 
 In case you want to know there was also [previous api](https://medium.com/@OhadShai/async-with-style-kotlin-web-backend-with-ktor-coroutines-and-jasync-mysql-b34e8c83e4bd).
 
-An example Kotlin project can be found here: https://github.com/jasync-sql/jasync-sql/tree/master/samples/ktor
+An example Kotlin project (not up to date) can be found here: https://github.com/jasync-sql/jasync-sql/tree/master/samples/ktor

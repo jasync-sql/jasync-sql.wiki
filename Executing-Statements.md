@@ -49,7 +49,10 @@ The API itself is similar to regular query with an additional parameter which is
 ```kotlin
 fun sendPreparedStatement(query: String, values: List<Any?>): CompletableFuture<QueryResult>
 ```  
-
+An example of such a query can look like:
+```kotlin
+sendPreparedStatement("select * from posts where created_at_year > ?", listOf(2011))
+```
 Some more info on prepared statements from [wikipedia](https://en.wikipedia.org/wiki/Prepared_statement):  
 
 > As compared to executing statements directly, prepared statements offer two main advantages:

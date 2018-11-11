@@ -44,4 +44,14 @@ When an error occurred, a `com.github.jasync.sql.db.exceptions.DatabaseException
 
 ## Prepared Statements
 
- 
+Prepared statement is a statement that is sent to the database separately from the parameters (which are marked by ? in the query).
+The API itself is similar to regular query with an additional parameter which is the list of parameters values:
+`fun sendPreparedStatement(query: String, values: List<Any?>): CompletableFuture<QueryResult>`.  
+
+Some more info on prepared statements from [wikipedia](https://en.wikipedia.org/wiki/Prepared_statement):  
+
+> As compared to executing statements directly, prepared statements offer two main advantages:
+> * The overhead of compiling the statement is incurred only once, although the statement is executed multiple times. However not all optimization can be performed at the time the statement template is compiled, for two reasons: the best plan may depend on the specific values of the parameters, and the best plan may change as tables and indexes change over time.
+> * Prepared statements are resilient against SQL injection because values which are transmitted later using a different protocol are not compiled like the statement template. If the statement template is not derived from external input, SQL injection cannot occur.
+>
+> On the other hand, if a query is executed only once, server-side prepared statements can be slower because of the additional round-trip to the server. Implementation limitations may also lead to performance penalties; for example, some versions of MySQL did not cache the results of prepared queries. A stored procedure, which is also precompiled and stored on the server for later execution, has similar advantages. Unlike a stored procedure, a prepared statement is not normally written in a procedural language and cannot use or modify variables or use control flow structures, relying instead on the declarative database query language. Due to their simplicity and client-side emulation, prepared statements are more portable across vendors.

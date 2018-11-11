@@ -45,8 +45,10 @@ When an error occurred, a `com.github.jasync.sql.db.exceptions.DatabaseException
 ## Prepared Statements
 
 Prepared statement is a statement that is sent to the database separately from the parameters (which are marked by ? in the query).
-The API itself is similar to regular query with an additional parameter which is the list of parameters values:
-`fun sendPreparedStatement(query: String, values: List<Any?>): CompletableFuture<QueryResult>`.  
+The API itself is similar to regular query with an additional parameter which is the list of parameters values:  
+```kotlin
+fun sendPreparedStatement(query: String, values: List<Any?>): CompletableFuture<QueryResult>
+```  
 
 Some more info on prepared statements from [wikipedia](https://en.wikipedia.org/wiki/Prepared_statement):  
 

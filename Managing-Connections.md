@@ -4,6 +4,13 @@ In order to be able to execute multiple queries simultaneously one should use a 
 `ConnectionPool` is responsible to manage connections, borrow them for query execution and validate they are still alive. Aside from construction, `ConnectionPool` has the same interface as a `Connection`. Here is how a connection pool is constructed:
 
 ```Java
+Configuration configuration = new Configuration(
+        "username",
+        "host.com",
+        3306,
+        "password",
+        "schema"
+      )
 PoolConfiguration poolConfiguration = new PoolConfiguration(
         100,                            // maxObjects
         TimeUnit.MINUTES.toMillis(15),  // maxIdle

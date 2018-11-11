@@ -8,7 +8,7 @@ There are many implementations of connection pool for JDBC. However, we can not 
 There are 3 types of pools:
 * `SingleThreaded` - it occupies a dedicated thread for connection management in order to avoid concurrency issues. See more explanation how that works [here](https://github.com/Kotlin/kotlinx.coroutines/blob/master/docs/shared-mutable-state-and-concurrency.md#thread-confinement-fine-grained). This method is problematic because operations are done one after another. On top of that, there are couple of operations that are blocking: creating a connection and testing idle connections. There are various issues for high latency when working in some scenarios.
 * `PartitionedPool` - a workaround to the blocking issue with `SingleThreadedConnectionPool` that create multiple `SingleThreaded ConnectionPools` each with its own worker. The pool is selected by a modulus on `thread id`.
-* `ActorBasedConnectionPool` - a new implementation of object pool based on an Actor.
+* `ActorBasedConnectionPool` - a new implementation of object pool based on an Actor. More info about it here: https://medium.freecodecamp.org/how-to-implement-an-object-pool-with-an-actor-in-kotlin-ed06d3ba6257
 
 Main classes in the API:
 * `AsyncObjectPool` interface.

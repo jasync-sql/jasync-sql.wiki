@@ -34,5 +34,5 @@ Usually, querying a database include 3 layers: Driver API, Connection Pool, and 
 * A connection pool. 
 * a-la-JDBC [type safety](Type-Safety).
 
-It is possible to use the driver separately.
+It is possible to use the driver separately and to write your own lib to provide other parts. [scalike-jdbc-async](https://github.com/scalikejdbc/scalikejdbc-async) did something similar to the original lib.
 

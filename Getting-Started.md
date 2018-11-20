@@ -9,7 +9,8 @@ Connection connection = PostgreSQLConnectionBuilder.createConnectionPool(
      "jdbc:postgresql://$host:$port/$database?user=$username&password=$password");
 
 // Execute query
-CompletableFuture<QueryResult> future = connection.sendPreparedStatement("select * from table");
+CompletableFuture<QueryResult> future = connection.sendPreparedStatement(
+     "select * from table");
 // work with result ...
 // Close the connection pool
 connection.disconnect().get()

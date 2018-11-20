@@ -1,49 +1,18 @@
 
 ```Java
 // Connection to MySQL DB
-Connection connection = new MySQLConnection(
-      new Configuration(
-        "username",
-        "host.com",
-        3306,
-        "password",
-        "schema"
-      )
-    );
+Connection connection = new MySQLConnectionBuilder.createConnectionPool(
+               "jdbc:mysql://$host:$port/$database?user=$username&password=$password");
+     
 // Connection to PostgreSQL DB    
-Connection connection = new PostgreSQLConnection(
-      new Configuration(
-        "username",
-        "host.com",
-        5324,
-        "password",
-        "schema"
-      )
-    );
-// And then connect    
-CompletableFuture<Connection> connectFuture = connection.connect()
-// Wait for connection to be ready   
-// ...    
+Connection connection = PostgreSQLConnectionBuilder.createConnectionPool(
+               "jdbc:postgresql://$host:$port/$database?user=$username&password=$password");
+
 // Execute query
 CompletableFuture<QueryResult> future = connection.sendPreparedStatement("select * from table");
-// Close the connection
+// work with result ...
+// Close the connection pool
 connection.disconnect().get()
-```
-
-The above example is a simple usage of the driver. In most real world scenarios there is one missing part here. Each `Connection` from above is capable of handling one query at a time. In order to be able to execute multiple connections simultanously one should use a `ConnectionPool`.  
-
-`ConnectionPool` is responsible to manage connections, borrow them for query execution and validate they are still alive. Aside from construction, `ConnectionPool` has the same interface as a `Connection`. Here is how a connection pool is constructed:
-
-```Java
-PoolConfiguration poolConfiguration = new PoolConfiguration(
-        100,                            // maxObjects
-        TimeUnit.MINUTES.toMillis(15),  // maxIdle
-        10_000,                         // maxQueueSize
-        TimeUnit.SECONDS.toMillis(30)   // validationInterval
-);
-Connection connectionPool = new ConnectionPool<>(
-        // for PostgreSQL use PostgreSQLConnectionFactory instead of MySQLConnectionFactory
-                                  new MySQLConnectionFactory(configuration), poolConfiguration);
 ```
 
 See a full example at [jasync-mysql-example](https://github.com/jasync-sql/jasync-mysql-example) and [jasync-postgresql-example](https://github.com/jasync-sql/jasync-postgresql-example).

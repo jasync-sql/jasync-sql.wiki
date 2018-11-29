@@ -64,3 +64,5 @@ data class ConnectionPoolConfiguration @JvmOverloads constructor(
         val allocator: ByteBufAllocator = PooledByteBufAllocator.DEFAULT
 )
 ```
+
+In order to help with constructing this object `ConnectionPoolConfigurationBuilder` can be used.

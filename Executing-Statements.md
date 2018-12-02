@@ -25,7 +25,7 @@ queryResult.rowsAffected // 1 row affected
 A simple select statement will look like that:
 ```kotlin
 val queryResult: QueryResult = connection.sendQuery("SELECT * FROM users")
-val result: ResultSet = queryResult.rows!! // in case we know there are returned rows
+val result: ResultSet = queryResult.rows
 result[0]["id"] // 1
 result[0][0] // 1
 result[0]["name"] // 'Boogie Man'

@@ -60,3 +60,13 @@ Some more info on prepared statements from [wikipedia](https://en.wikipedia.org/
 > * Prepared statements are resilient against SQL injection because values which are transmitted later using a different protocol are not compiled like the statement template. If the statement template is not derived from external input, SQL injection cannot occur.
 >
 > On the other hand, if a query is executed only once, server-side prepared statements can be slower because of the additional round-trip to the server. Implementation limitations may also lead to performance penalties; for example, some versions of MySQL did not cache the results of prepared queries. A stored procedure, which is also precompiled and stored on the server for later execution, has similar advantages. Unlike a stored procedure, a prepared statement is not normally written in a procedural language and cannot use or modify variables or use control flow structures, relying instead on the declarative database query language. Due to their simplicity and client-side emulation, prepared statements are more portable across vendors.
+
+## Transactions
+
+Connection supports transactions with the following API:
+```kotlin
+fun <A> inTransaction(f: (Connection) -> CompletableFuture<A>): CompletableFuture<A>
+```
+Essentially `f()` is a method that executes queries on the connection. In case the future fails, the transaction will be rolled back.
+
+You can see more details about the implementation here: https://medium.com/@OhadShai/just-a-small-example-of-how-kotlin-coroutines-are-great-c9774fe8434

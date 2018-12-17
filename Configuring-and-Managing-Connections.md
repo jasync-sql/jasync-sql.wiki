@@ -65,10 +65,10 @@ data class ConnectionPoolConfiguration @JvmOverloads constructor(
 )
 ```
 
-In order to help with constructing this object `ConnectionPoolConfigurationBuilder` can be used.
+In order to help with constructing this object, `ConnectionPoolConfigurationBuilder` can be used.
 
 ## Connections lifecycle
 
-When working with connection pool, the user no longer responsible to open and close connections manually. So `sendQuery()` and `sendPreparedStatement()` are automatically acquiring an open connection and give it back to the pool after usage.  
+When working with a connection pool, the user no longer responsible to open and close connections manually. So `sendQuery()` and `sendPreparedStatement()` are automatically acquiring an open connection and give it back to the pool after usage.  
 
-The recommended way to use it is to call `connection.connect().get()` on server startup, and to close the pool on the shutdown of the server. Then there is no need to call `connect` or `close` on the actual connections.
+The recommended way to use it is to call `disconnect().get()` on the shutdown of the server. Then there is no need to call `connect` or `disconnect` on the actual connections.

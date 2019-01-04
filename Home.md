@@ -18,6 +18,7 @@ Content:
 * [API Overview](API-Overview)
 * [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)
+* [Native Transport](Native-Transport)
 * [FAQ](FAQ)
 * [Links](Links)
 * Internals

@@ -19,6 +19,7 @@ Content:
 * [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)
 * [Native Transport](Native-Transport)
+* [Migrating from Mauricio Driver](Mauricio-Driver-Migration)
 * [FAQ](FAQ)
 * [Links](Links)
 * Internals

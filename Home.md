@@ -7,6 +7,7 @@ Supported databases:
 * [MySQL](https://www.mysql.com/)
 * [MariaDB](https://mariadb.org/) - Not tested but should be compatible with MySQL.
 * [PostgreSQL](https://www.postgresql.org/)
+* [CockroachDB][https://github.com/cockroachdb/cockroach] - Using PostgreSQL driver (Not tested).
 
 Content:
 

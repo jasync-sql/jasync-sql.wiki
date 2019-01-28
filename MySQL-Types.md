@@ -22,8 +22,9 @@ decimal | BigDecimal
 string | String
 var_string | String
 varchar | String
-time | scala.concurrent.Duration
+time | java.util.Duration
 text | String
+JSON | String
 enum | String
 blob | Array[Byte]
 
@@ -45,7 +46,6 @@ java.util.Date | timestamp
 java.sql.Timestamp | timestamp
 java.sql.Time | time
 String | string
-JSON | string
 ByteArray | blob
 java.nio.ByteBuffer | blob
 io.netty.buffer.ByteBuf | blob

@@ -39,13 +39,14 @@ Double | double
 BigDecimal | decimal
 LocalDate | date
 DateTime | timestamp
-scala.concurrent.Duration | time
+java.util.Duration | time
 java.sql.Date | date
 java.util.Date | timestamp
 java.sql.Timestamp | timestamp
 java.sql.Time | time
 String | string
-Array[Byte] | blob
+JSON | string
+ByteArray | blob
 java.nio.ByteBuffer | blob
 io.netty.buffer.ByteBuf | blob
 

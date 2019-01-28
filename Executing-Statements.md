@@ -60,7 +60,7 @@ It is advised to release the query immediately if it is created dynamically (ie 
 Release a statement immediately is done by an additional boolean parameter to `sendPreparedStatement()`
 Otherwise, there are the following options:
 * Not release at all - this is good if all prepared statements are known in advance and will not leak
-* Release manually via releasePreparedStatement() - this is usually not recommended and will not work with connection pool
+* Release manually via `releasePreparedStatement()` - this is usually not recommended and will not work with connection pool
    
 
 ### More Info

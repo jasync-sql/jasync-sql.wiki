@@ -44,15 +44,26 @@ When an error occurred, a `com.github.jasync.sql.db.exceptions.DatabaseException
 
 ## Prepared Statements
 
-Prepared statement is a statement that is sent to the database separately from the parameters (which are marked by ? in the query).
+A prepared statement is a statement that is sent to the database separately from the parameters (which are marked by ? in the query).
 The API itself is similar to regular query with an additional parameter which is the list of parameters values:  
 ```kotlin
-fun sendPreparedStatement(query: String, values: List<Any?>): CompletableFuture<QueryResult>
+fun sendPreparedStatement(query: String, values: List<Any?>, release: Boolean): CompletableFuture<QueryResult>
 ```  
 An example of such a query can look like:
 ```kotlin
 sendPreparedStatement("select * from posts where created_at_year > ?", listOf(2011))
 ```
+
+### Closing Prepared Statements
+
+It is advised to release the query immediately if it is created dynamically (ie from user input).
+Release a statement immediately is done by an additional boolean parameter to `sendPreparedStatement()`
+Otherwise, there are the following options:
+* Not release at all - this is good if all prepared statements are known in advance and will not leak
+* Release manually via releasePreparedStatement() - this is usually not recommended and will not work with connection pool
+   
+
+### More Info
 Some more info on prepared statements from [wikipedia](https://en.wikipedia.org/wiki/Prepared_statement):  
 
 > As compared to executing statements directly, prepared statements offer two main advantages:

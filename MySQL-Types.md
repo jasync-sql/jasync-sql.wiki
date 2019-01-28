@@ -26,7 +26,7 @@ time | java.util.Duration
 text | String
 JSON | String
 enum | String
-blob | Array[Byte]
+blob | ByteArray
 
 Now when you're setting parameters for a prepared statement:
 

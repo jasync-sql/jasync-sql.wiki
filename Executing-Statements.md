@@ -56,11 +56,12 @@ sendPreparedStatement("select * from posts where created_at_year > ?", listOf(20
 
 ### Closing Prepared Statements
 
-It is advised to release the query immediately if it is created dynamically (ie from user input).
+In Mauricio lib, there was no support to close a prepared statement. This is fine in most cases, statements are cached in the database and reused thus more performant. Also, when the connection is closed all it's prepared statements are deallocated.  
+However, in some cases dynamically prepared statements create a leak that prevents from creating more prepared statements. In such cases, it is advised to release the statement immediately.  
 Release a statement immediately is done by an additional boolean parameter to `sendPreparedStatement()`
 Otherwise, there are the following options:
-* Not release at all - this is good if all prepared statements are known in advance and will not leak
-* Release manually via `releasePreparedStatement()` - this is usually not recommended and will not work with connection pool
+* Not release at all - this is good if all prepared statements are known in advance and will not leak.
+* Release manually via `releasePreparedStatement()` - this is usually not recommended and will not work with a connection pool.
    
 
 ### More Info

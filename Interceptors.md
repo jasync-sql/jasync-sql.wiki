@@ -13,7 +13,7 @@ Manipulating the value and returning a different value allows manipulating state
 
 The `interceptQueryComplete` allows installing a hook on the result itself in a similar manner.
 
-Once interceptor is implement it, add it to the pool configuration or connection configuration.
+Once interceptor is implemented, add it to the pool configuration or connection configuration.
 
 ## MDC Support
 

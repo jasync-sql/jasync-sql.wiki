@@ -35,6 +35,7 @@ The builder has other flavors. the most detailed one accept a `ConnectionPoolCon
  * @param allocator the netty buffer allocator to be used
  *  * @param maxObjects how many objects this pool will hold
  * @param maxIdleTime number of milliseconds for which the objects are going to be kept as idle (not in use by clients of the pool)
+ * @param maxConnectionTtl number of milliseconds an object in this pool should be kept alive, negative values mean no aging out
  * @param maxPendingQueries when there are no more objects, the pool can queue up requests to serve later then there
  *                     are objects available, this is the maximum number of enqueued requests
  * @param connectionValidationInterval pools will use this value as the timer period to validate idle objects.
@@ -42,26 +43,35 @@ The builder has other flavors. the most detailed one accept a `ConnectionPoolCon
  * @param connectionTestTimeout the timeout for connection tests performed by pools
  * @param queryTimeout the optional query timeout
  * @param executionContext the thread pool to run the callbacks on
+ * @param eventLoopGroup the netty event loop group - use this to select native/nio transport.
+ * @param coroutineDispatcher thread pool for the actor operations of the connection pool
+ * @param applicationName optional name to be passed to the database for reporting
+ * @param interceptors optional delegates to call on query execution
  *
  */
 data class ConnectionPoolConfiguration @JvmOverloads constructor(
-        val host: String = "localhost",
-        val port: Int = 5432,
-        val database: String? = null,
-        val username: String = "dbuser",
-        val password: String? = null,
-        val maxActiveConnections: Int = 1,
-        val maxIdleTime: Long = TimeUnit.MINUTES.toMillis(1),
-        val maxPendingQueries: Int = Int.MAX_VALUE,
-        val connectionValidationInterval: Long = 5000,
-        val connectionCreateTimeout: Long = 5000,
-        val connectionTestTimeout: Long = 5000,
-        val queryTimeout: Long? = null,
-        val executionContext: Executor = ExecutorServiceUtils.CommonPool,
-        val ssl: SSLConfiguration = SSLConfiguration(),
-        val charset: Charset = CharsetUtil.UTF_8,
-        val maximumMessageSize: Int = 16777216,
-        val allocator: ByteBufAllocator = PooledByteBufAllocator.DEFAULT
+    val host: String = "localhost",
+    val port: Int = 5432,
+    val database: String? = null,
+    val username: String = "dbuser",
+    val password: String? = null,
+    val maxActiveConnections: Int = 1,
+    val maxIdleTime: Long = TimeUnit.MINUTES.toMillis(1),
+    val maxPendingQueries: Int = Int.MAX_VALUE,
+    val connectionValidationInterval: Long = 5000,
+    val connectionCreateTimeout: Long = 5000,
+    val connectionTestTimeout: Long = 5000,
+    val queryTimeout: Long? = null,
+    val eventLoopGroup: EventLoopGroup = NettyUtils.DefaultEventLoopGroup,
+    val executionContext: Executor = ExecutorServiceUtils.CommonPool,
+    val coroutineDispatcher: CoroutineDispatcher = Dispatchers.Default,
+    val ssl: SSLConfiguration = SSLConfiguration(),
+    val charset: Charset = CharsetUtil.UTF_8,
+    val maximumMessageSize: Int = 16777216,
+    val allocator: ByteBufAllocator = PooledByteBufAllocator.DEFAULT,
+    val applicationName: String? = null,
+    val interceptors: List<Supplier<QueryInterceptor>> = emptyList(),
+    val maxConnectionTtl: Long? = null
 )
 ```
 

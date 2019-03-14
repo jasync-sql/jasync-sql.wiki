@@ -18,3 +18,7 @@ A: No, but it is possible to work around that on a query use `astext()`. See mor
 To see the full list of supported types got to the relevant readme:
 * [MySQL](https://github.com/jasync-sql/jasync-sql/blob/master/mysql-async/README.md)
 * [PostgreSQL](https://github.com/jasync-sql/jasync-sql/blob/master/postgresql-async/README.md)
+
+### Q: I am getting the following error: `prepared statement "X" does not exist`. What can cause this?
+
+A: Prepared Statements are compiled once and stored per connection both on the DB and on a cache in the client. This error means that the statement is missing in the DB (by ID). It can be caused by various reasons. For example, a proxy such as [pgbouncer](https://pgbouncer.github.io/) in `transaction` mode is dropping the connection in the proxy without notifying the client. To overcome that either set `sendPreparedStatement(..., release=true)` or change how the proxy is configured.

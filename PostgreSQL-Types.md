@@ -49,6 +49,8 @@ LocalDateTime | timestamp
 DateTime | timestamp_with_timezone
 LocalTime | time
 
-Array types are encoded with the kind of object they hold and not the array type itself. Java `Collection` and
+* Array types are encoded with the kind of object they hold and not the array type itself. Java `Collection` and
 Scala `Traversable` objects are also assumed to be arrays of the types they hold and will be sent to PostgreSQL
 like that.
+
+* `null` values are supported, In prepared statement pass `null`.

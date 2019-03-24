@@ -3,6 +3,9 @@
 * [awesome-java](https://github.com/akullpp/awesome-java#database)
 * [awesome-kotlin](https://kotlin.link/?q=jasync-sql) and also [here](https://github.com/KotlinBy/awesome-kotlin#libraries-frameworks-database)
 * [swift.ctolib.com](https://swift.ctolib.com/jasync-sql-jasync-sql.html)
+* [An introduction to Vert.x, the fastest Java framework today](https://medium.freecodecamp.org/an-introduction-to-vert-x-the-fastest-java-framework-today-27d8661ceb14)
+* [javamagazine](http://www.javamagazine.mozaicreader.com/MarchApril2019)
+* [jdon](https://www.jdon.com/51872)
 
 ## Alternatives
 

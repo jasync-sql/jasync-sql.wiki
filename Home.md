@@ -23,6 +23,7 @@ Content:
 * [Interceptors](Interceptors)
 * [Migrating from Mauricio Driver](Mauricio-Driver-Migration)
 * [FAQ](FAQ)
+* [Known Issues](Known-Issues)
 * [Links](Links)
 * Internals
   * [Connection Pool](Connection-Pool)

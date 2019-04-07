@@ -31,7 +31,8 @@ Content:
   * [Query Timeout](Query-Timeout)
   * Supported Data Types
     * [MySQL Types](MySQL-Types)
-    * [PostgreSQL Types](PostgreSQL-Types) 
+    * [PostgreSQL Types](PostgreSQL-Types)
+  * [Supported Protocol Encoding](Supported-Encoding)
 
 
 Usually, querying a database include 3 layers: Driver API, Connection Pool, and ORM or another way to get type safety. This library has all those:

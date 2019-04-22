@@ -12,3 +12,5 @@ In case you would like to use other charsets there are 2 options:
 * Add a JVM property: `-DjasyncMysqlUTF8Collation=83` (or replace 83 with the one you want to use). This will change the default encoding itself.
 
 For more details you can see the PR: https://github.com/jasync-sql/jasync-sql/pull/115
+
+List of unicode charsets can be seen here: https://dev.mysql.com/doc/refman/8.0/en/charset-mysql.html

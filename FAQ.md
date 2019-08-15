@@ -22,3 +22,7 @@ To see the full list of supported types got to the relevant readme:
 ### Q: I am getting the following error: `prepared statement "X" does not exist`. What can cause this?
 
 A: Prepared Statements are compiled once and stored per connection both on the DB and on a cache in the client. This error means that the statement is missing in the DB (by ID). It can be caused by various reasons. For example, a proxy such as [pgbouncer](https://pgbouncer.github.io/) in `transaction` mode is dropping the connection in the proxy without notifying the client. To overcome that either set `sendPreparedStatement(..., release=true)` or change how the proxy is configured.
+
+### Q: How can I see the message begin sent and received between the driver and the server?
+
+A: turn on trace logging for `com.github.jasync.sql.db`.

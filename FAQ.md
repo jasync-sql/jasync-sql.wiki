@@ -15,7 +15,7 @@ A: It is supported for PostgreSQL. Use `SSLConfiguration` to configure SSL.
 
 A: No, but it is possible to work around that on a query use `astext()`. See more details here: https://github.com/jasync-sql/jasync-sql/issues/30.
 
-To see the full list of supported types got to the relevant readme:
+The full list of supported types available here:
 * [MySQL](https://github.com/jasync-sql/jasync-sql/blob/master/mysql-async/README.md)
 * [PostgreSQL](https://github.com/jasync-sql/jasync-sql/blob/master/postgresql-async/README.md)
 

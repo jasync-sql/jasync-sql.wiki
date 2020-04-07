@@ -26,3 +26,7 @@ A: Prepared Statements are compiled once and stored per connection both on the D
 ### Q: How can I see the message begin sent and received between the driver and the server?
 
 A: turn on trace logging for `com.github.jasync.sql.db`. To debug pool related issue define 'com.github.jasync.sql.db.pool' instead.
+
+### Q: How can I obtain the specific error code received from the db?
+
+A: Cast the exception to MysqlException or postgres [GenericDatabaseException](https://github.com/jasync-sql/jasync-sql/blob/master/postgresql-async/src/main/java/com/github/jasync/sql/db/postgresql/exceptions/GenericDatabaseException.kt) similar to how it was done [here](https://github.com/jasync-sql/jasync-sql/blob/e9896d615b3b997ca0f05a67f21f6ab40f54bbaf/r2dbc-mysql/src/main/java/JasyncStatement.kt#L110). 

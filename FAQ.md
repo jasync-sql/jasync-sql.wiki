@@ -25,4 +25,4 @@ A: Prepared Statements are compiled once and stored per connection both on the D
 
 ### Q: How can I see the message begin sent and received between the driver and the server?
 
-A: turn on trace logging for `com.github.jasync.sql.db`.
+A: turn on trace logging for `com.github.jasync.sql.db`. To debug pool related issue define 'com.github.jasync.sql.db.pool' instead.

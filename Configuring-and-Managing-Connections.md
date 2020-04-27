@@ -82,3 +82,7 @@ In order to help with constructing this object, `ConnectionPoolConfigurationBuil
 When working with a connection pool, the user no longer responsible to open and close connections manually. So `sendQuery()` and `sendPreparedStatement()` are automatically acquiring an open connection and give it back to the pool after usage.  
 
 The recommended way to use it is to call `disconnect().get()` on the shutdown of the server. Then there is no need to call `connect` or `disconnect` on the actual connections.
+
+## System properties
+The configurations below are more esoteric, hence configured by a system property:
+* jasyncDoNotInterceptChecks (`-DjasyncDoNotInterceptChecks=true`) will tell the driver not to intercept test queries. See [#188](https://github.com/jasync-sql/jasync-sql/issues/188) for more details.

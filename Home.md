@@ -23,6 +23,7 @@ Content:
 * [Native Transport](Native-Transport)
 * [Interceptors](Interceptors)
 * [Migrating from Mauricio Driver](Mauricio-Driver-Migration)
+* [Using the Object Pool](Object-Pool)
 * [FAQ](FAQ)
 * [Known Issues](Known-Issues)
 * [Links](Links)

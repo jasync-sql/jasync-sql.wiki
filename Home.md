@@ -20,7 +20,7 @@ Content:
 * [API Overview](API-Overview)
 * [Type Safety](Type-Safety)
 * [Kotlin Specific API](Kotlin-API)
-* [Native Transport](Native-Transport)
+* [Native Transport & Unix Domain Socket](Native-Transport-&-Unix-Domain-Socket)
 * [Interceptors](Interceptors)
 * [Migrating from Mauricio Driver](Mauricio-Driver-Migration)
 * [Using the Object Pool](Object-Pool)

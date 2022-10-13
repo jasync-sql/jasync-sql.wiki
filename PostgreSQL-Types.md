@@ -54,3 +54,6 @@ Scala `Traversable` objects are also assumed to be arrays of the types they hold
 like that.
 
 * `null` values are supported, In prepared statement pass `null`.
+
+
+* Spatial / Geometry data types (postgis<->jts) are supported via module `jasync-postgis-jts`.

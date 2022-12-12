@@ -56,4 +56,7 @@ like that.
 * `null` values are supported, In prepared statement pass `null`.
 
 
-* Spatial / Geometry data types (postgis<->jts) are supported via module `jasync-postgis-jts`.
+* Spatial / Geometry data types (postgis<->jts) are supported via module `jasync-postgis-jts`. In order to use geometry types import the module and init with the following code:
+```
+JasyncPostgisRegister.init(connection)
+```
